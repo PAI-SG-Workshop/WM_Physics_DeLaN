@@ -1,0 +1,17 @@
+{
+ "name": "wm_delan",
+ "group": "WM_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "test torque MSE (N m)^2",
+ "value": 0.0053,
+ "chance": 19.7934,
+ "first10_loss": 29.83513,
+ "last10_loss": 0.01384,
+ "gpu_h": 0.011,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 13:30",
+ "notes": "Deep Lagrangian Networks (Lutter et al. 2019): structured inverse dynamics, 2-link arm; 12000 train / 3000 test samples; reference = ridge regression; 5000 steps; seed 777"
+}
